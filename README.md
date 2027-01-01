@@ -4,23 +4,16 @@ Full-stack developer from Damanhour, Egypt, building Arabic and English products
 
 🌐 [drkhedr.com](https://drkhedr.com) · 💼 Open to full-time and freelance roles
 
-## Tech stack
-
-**Languages:** TypeScript, JavaScript, Python, Dart, Kotlin
-**Backend:** NestJS, Node.js, Prisma, MongoDB, REST APIs
-**Frontend & mobile:** Next.js, React, Flutter
-**Bots & automation:** Telegram bots (Telethon), WhatsApp automation
-**Infra:** Linux VPS, Cloudflare Pages
-
 ## Featured projects
 
 | Project | What it is | Stack |
 |---|---|---|
-| [eda-drug-alerts-bot](https://github.com/drkhedr/eda-drug-alerts-bot) | Telegram bot that sends Egyptian Drug Authority recall and counterfeit notices, with Arabic search | Python |
-| [eg-drugs](https://github.com/drkhedr/eg-drugs) | 27K+ Egyptian medicines dataset (Arabic & English) in CSV, JSON, SQLite and a public REST API | Data, API |
-| [aak-li](https://github.com/drkhedr/aak-li) | URL shortener built on the Next.js App Router and Prisma | Next.js, Prisma |
-| [AlbumsBot](https://github.com/drkhedr/AlbumsBot) | Bot for managing one or more artists' albums | TypeScript |
-| [simpleswap](https://github.com/drkhedr/simpleswap) | Python package for the simpleswap.io API | Python |
+| [masar-helpdesk](https://github.com/drkhedr/masar-helpdesk) | Offline-first helpdesk in Arabic and English, for desktop and mobile, with sync, roles and a demo mode | Flutter, TypeScript, Cloudflare Workers |
+| [eda-drug-alerts-bot](https://github.com/drkhedr/eda-drug-alerts-bot) | Unofficial Telegram bot that sends Egyptian Drug Authority recall and counterfeit notices, with Arabic search. [Open the bot](https://t.me/edanotice_bot) | Python, Cloudflare Workers |
+| [el-agzakhana](https://github.com/drkhedr/el-agzakhana) | 3D pharmacy game for practising prescription reading and dispensing, in Arabic and English. [Play it](https://el-agzakhana.drkhedr.workers.dev/) | JavaScript, Three.js, Cloudflare Workers |
+| [AlbumsBot](https://github.com/drkhedr/AlbumsBot) | Telegram bot and Mini App for sharing artists' albums, with an admin panel | TypeScript, Python |
+| [travis](https://github.com/drkhedr/travis) | Travel agency site with tour packages, bookings and reviews | Django, Tailwind CSS |
+| [simpleswap](https://github.com/drkhedr/simpleswap) | Python client for the SimpleSwap exchange API, [published on PyPI](https://pypi.org/project/simpleswap/) | Python |
 
 ### Client work (private repos)
 
@@ -31,6 +24,14 @@ Full-stack developer from Damanhour, Egypt, building Arabic and English products
 - **Dental ceramist site**: landing page with admin dashboard on Cloudflare Pages
 
 Code samples and walkthroughs available on request.
+
+## Tech stack
+
+- **Languages:** TypeScript, JavaScript, Python, Dart, Kotlin
+- **Backend:** NestJS, Node.js, Django, Prisma, MongoDB, REST APIs
+- **Frontend & mobile:** Next.js, React, Flutter
+- **Bots & automation:** Telegram bots and Mini Apps, WhatsApp automation
+- **Infra:** Linux VPS, Cloudflare Workers and Pages
 
 ## Contact
 
