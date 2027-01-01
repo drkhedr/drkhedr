@@ -30,7 +30,7 @@ Code samples and walkthroughs available on request.
 - **Languages:** TypeScript, JavaScript, Python, Dart, Kotlin
 - **Backend:** NestJS, Node.js, Django, Prisma, MongoDB, REST APIs
 - **Frontend & mobile:** Next.js, React, Flutter
-- **Bots & automation:** Telegram bots and Mini Apps, WhatsApp automation
+- **Bots & automation:** Telegram bots (Telethon) and Mini Apps, WhatsApp automation
 - **Infra:** Linux VPS, Cloudflare Workers and Pages
 
 ## Contact
